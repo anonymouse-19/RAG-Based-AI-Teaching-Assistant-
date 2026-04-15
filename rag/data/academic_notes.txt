@@ -1,0 +1,19 @@
+Linear Algebra:
+A vector space is a set of vectors closed under vector addition and scalar multiplication.
+A basis of a vector space is a linearly independent set that spans the space.
+Eigenvalues of a matrix A satisfy det(A - lambda*I) = 0.
+
+Calculus:
+If f is differentiable at a point, then it is continuous at that point.
+The derivative of x^n is n*x^(n-1).
+The chain rule states: d/dx f(g(x)) = f'(g(x)) * g'(x).
+
+Machine Learning:
+Overfitting occurs when a model learns noise in training data and performs poorly on unseen data.
+Regularization methods such as L1 and L2 penalize large weights to improve generalization.
+Cross-validation estimates model performance by splitting data into train-validation folds.
+
+Operating Systems:
+A process is an instance of a program in execution.
+Context switching saves and restores process state so the CPU can switch tasks.
+Deadlock requires mutual exclusion, hold-and-wait, no preemption, and circular wait.
